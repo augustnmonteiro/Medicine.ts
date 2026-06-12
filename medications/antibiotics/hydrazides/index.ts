@@ -1,0 +1,1 @@
+export { Isoniazid } from './ISONIAZID';

@@ -1,0 +1,1 @@
+export { Pyrazinamide } from './PYRAZINAMIDE';

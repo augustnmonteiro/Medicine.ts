@@ -1,0 +1,1 @@
+export { Vancomycin } from './VANCOMYCIN';

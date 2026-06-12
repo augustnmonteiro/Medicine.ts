@@ -1,0 +1,1 @@
+export { Ethambutol } from './ETHAMBUTOL';

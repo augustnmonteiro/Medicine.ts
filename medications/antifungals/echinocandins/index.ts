@@ -1,0 +1,1 @@
+export { Caspofungin } from './CASPOFUNGIN';

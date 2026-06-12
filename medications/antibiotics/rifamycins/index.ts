@@ -1,0 +1,1 @@
+export { Rifampin } from './RIFAMPIN';
